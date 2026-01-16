@@ -1,0 +1,10 @@
+.container{
+    
+    justify-content: center;
+    align-items: center;        
+    width: 200px;
+    border: 2px solid rgb(130, 123, 123);
+    margin: 30px;
+    background-color: antiquewhite;
+}
+
